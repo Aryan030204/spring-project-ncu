@@ -53,3 +53,4 @@ trap cleanup SIGINT SIGTERM
 # Wait for user to stop services
 wait
 
+

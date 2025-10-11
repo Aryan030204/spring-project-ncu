@@ -8,3 +8,4 @@ EXPOSE 8080 8081 8761 8888
 
 ENTRYPOINT ["java","-jar","/app.jar"]
 
+
