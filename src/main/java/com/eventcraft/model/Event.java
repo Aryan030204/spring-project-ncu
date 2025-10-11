@@ -129,10 +129,13 @@ public class Event {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 
 
 
 
+=======
+>>>>>>> parent of b7e6217 (add apiGateway and configServer)
 =======
 >>>>>>> parent of b7e6217 (add apiGateway and configServer)

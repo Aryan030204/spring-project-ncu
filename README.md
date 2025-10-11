@@ -165,10 +165,13 @@ The application will automatically create the following tables:
 - The application uses H2 database for development by default, but MySQL is configured
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 
 
 
 
+=======
+>>>>>>> parent of b7e6217 (add apiGateway and configServer)
 =======
 >>>>>>> parent of b7e6217 (add apiGateway and configServer)
