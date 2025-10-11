@@ -164,8 +164,11 @@ The application will automatically create the following tables:
 - All endpoints are accessible without authentication
 - The application uses H2 database for development by default, but MySQL is configured
 
+<<<<<<< HEAD
 
 
 
 
 
+=======
+>>>>>>> parent of b7e6217 (add apiGateway and configServer)
