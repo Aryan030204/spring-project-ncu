@@ -12,15 +12,3 @@ public class RestTemplateConfig {
         return new RestTemplate();
     }
 }
-
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-
-
-
-
-=======
->>>>>>> parent of b7e6217 (add apiGateway and configServer)
-=======
->>>>>>> parent of b7e6217 (add apiGateway and configServer)

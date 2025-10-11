@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: eventcraft-config-server
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: classpath:/config
+        git:
+          uri: https://github.com/your-repo/eventcraft-config.git
+          default-label: main
+          clone-on-start: true
+        health:
+          repositories:
+            eventcraft:
+              label: main
+              name: eventcraft
+              profiles: dev
+
+server:
+  port: 8888
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,refresh,configprops
+  endpoint:
+    health:
+      show-details: always
