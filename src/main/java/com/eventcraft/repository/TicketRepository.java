@@ -14,3 +14,5 @@ public interface TicketRepository extends JpaRepository<Ticket, Long> {
     boolean existsByUserIdAndEventId(Long userId, Long eventId);
 }
 
+
+
