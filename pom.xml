@@ -51,7 +51,7 @@
             <scope>test</scope>
         </dependency>
         
-        <!-- Spring Cloud Gateway for API Gateway (excluded from main app) -->
+        <!-- Spring Cloud Gateway for API Gateway (disabled for main app) -->
         <!-- <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-gateway</artifactId>

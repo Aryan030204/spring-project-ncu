@@ -68,3 +68,4 @@ logging:
     com.eventcraft: INFO
     org.springframework.web: WARN
     org.hibernate.SQL: WARN
+
